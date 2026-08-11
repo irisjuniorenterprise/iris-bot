@@ -1,0 +1,105 @@
+:root {
+  /* --- Couleurs (charte IRIS) --- */
+  --primary: #1a3969;
+  --on-primary: #ffffff;
+  --secondary: #ff6633;
+  --on-secondary: #ffffff;
+  --accent: #5ab8de;
+  --on-accent: #ffffff;
+
+  --background: #f4f7fb;
+  --background-hero: linear-gradient(135deg, #0d2644 0%, #15426c 55%, #1a3969 100%);
+  --surface: #ffffff;
+  --surface-hover: #f1f5f9;
+  --surface-elevated: #ffffff;
+  --glass: rgba(255, 255, 255, 0.08);
+  --glass-border: rgba(255, 255, 255, 0.16);
+
+  --font-display: 'Montserrat', sans-serif;
+  --font-body: 'Montserrat', sans-serif;
+
+  --text-primary: #16233b;
+  --text-secondary: #5b6b85;
+  --text-muted: #97a2b8;
+  --text-inverse: #ffffff;
+
+  --success: #22c55e;
+  --info: #0ea5e9;
+  --warning: #f59e0b;
+  --danger: #ef4444;
+
+  --primary-hover: #12284a;
+  --secondary-hover: #e5561f;
+  --accent-hover: #48a4c9;
+  --disabled: #cbd5e1;
+
+  --border: #e6ebf3;
+  --border-light: #f1f5f9;
+  --border-strong: #b9c3d6;
+
+  --shadow-sm: 0 1px 2px rgba(13, 38, 68, 0.06);
+  --shadow-md: 0 8px 24px rgba(13, 38, 68, 0.10);
+  --shadow-lg: 0 20px 48px rgba(13, 38, 68, 0.16);
+  --focus: #5ab8de;
+
+  /* Signature : halo "iris" - degrade radial utilise pour le logo,
+     l'avatar du bot et les accents decoratifs. */
+  --gradient-iris: radial-gradient(circle at 30% 30%, #5ab8de 0%, #1a3969 55%, #0d2644 100%);
+  --gradient-warm: linear-gradient(135deg, #ff6633 0%, #ff8f5c 100%);
+
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-lg: 22px;
+  --radius-pill: 999px;
+  --container-max: 1280px;
+
+  --ease: cubic-bezier(0.4, 0, 0.2, 1);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --t-fast: 0.2s var(--ease);
+  --t-base: 0.35s var(--ease);
+  --t-slow: 0.6s var(--ease-out);
+}
+
+* { box-sizing: border-box; }
+
+html, body, #root {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  font-family: var(--font-body);
+  background: var(--background);
+  color: var(--text-primary);
+  -webkit-font-smoothing: antialiased;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+a { color: inherit; }
+
+::selection {
+  background: var(--accent);
+  color: var(--on-accent);
+}
+
+::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--border-strong); border-radius: var(--radius-pill); }
+
+:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}
