@@ -1,0 +1,81 @@
+{
+  "intents": [
+    {
+      "name": "greeting",
+      "patterns": ["bonjour", "salut", "hello", "coucou", "bonsoir"],
+      "responses": [
+        "Bonjour ! Je suis l'assistant virtuel d'IRIS Junior Création. Comment puis-je vous aider ?"
+      ]
+    },
+    {
+      "name": "about",
+      "patterns": ["qui êtes-vous", "iris c'est quoi", "junior entreprise", "présentation"],
+      "responses": [
+        "IRIS Junior Création est une Junior-Entreprise étudiante spécialisée dans le développement web, mobile et le marketing digital, portée par le slogan #ToTheNEXTLevel."
+      ]
+    },
+    {
+      "name": "services",
+      "patterns": ["service", "prestation", "que proposez", "que faites-vous"],
+      "responses": [
+        "Nous proposons du développement web, du développement mobile, de la stratégie marketing et de la création de contenus. Voulez-vous un devis pour l'un de ces services ?"
+      ]
+    },
+    {
+      "name": "pricing",
+      "patterns": ["prix", "tarif", "cout", "combien", "budget"],
+      "responses": [
+        "Nos tarifs varient selon le projet. Le plus simple est de nous décrire votre besoin via la page Devis pour recevoir une estimation personnalisée."
+      ]
+    },
+    {
+      "name": "devis",
+      "patterns": ["devis", "estimation", "proposition commerciale"],
+      "responses": [
+        "Vous pouvez demander un devis directement depuis la page « Devis » du site : décrivez votre projet et notre équipe vous répond rapidement."
+      ]
+    },
+    {
+      "name": "contact",
+      "patterns": ["contact", "email", "telephone", "joindre", "adresse"],
+      "responses": [
+        "Vous pouvez nous contacter via le formulaire de la page Contact du site, nous vous répondrons dans les plus brefs délais."
+      ]
+    },
+    {
+      "name": "recrutement",
+      "patterns": ["recrutement", "recruter", "rejoindre", "candidature", "postuler", "stage"],
+      "responses": [
+        "Nous recrutons régulièrement de nouveaux membres motivés ! Consultez la page Recrutement du site pour connaître les postes ouverts et déposer votre candidature."
+      ]
+    },
+    {
+      "name": "faq",
+      "patterns": ["faq", "question frequente", "aide generale"],
+      "responses": [
+        "Vous trouverez les réponses aux questions les plus fréquentes sur la page FAQ du site."
+      ]
+    },
+    {
+      "name": "weather",
+      "patterns": ["meteo", "temps", "temperature", "climat", "fait-il"],
+      "responses": [
+        "Je peux vous donner la météo ! Dites-moi simplement le nom de la ville."
+      ]
+    },
+    {
+      "name": "thanks",
+      "patterns": ["merci", "super", "parfait genial"],
+      "responses": [
+        "Avec plaisir ! N'hésitez pas si vous avez d'autres questions."
+      ]
+    },
+    {
+      "name": "goodbye",
+      "patterns": ["au revoir", "bye", "a bientot", "a plus"],
+      "responses": [
+        "Au revoir et à bientôt ! Passez une excellente journée avec IRIS."
+      ]
+    }
+  ]
+}
