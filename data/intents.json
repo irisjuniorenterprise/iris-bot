@@ -2,16 +2,16 @@
   "intents": [
     {
       "name": "greeting",
-      "patterns": ["bonjour", "salut", "hello", "coucou", "bonsoir"],
+      "patterns": ["bonjour", "salut", "hello", "coucou", "bonsoir" ,"hi","bon aprés-midi"],
       "responses": [
         "Bonjour ! Je suis l'assistant virtuel d'IRIS Junior Création. Comment puis-je vous aider ?"
       ]
     },
     {
       "name": "about",
-      "patterns": ["qui êtes-vous", "iris c'est quoi", "junior entreprise", "présentation"],
+      "patterns": ["qui êtes-vous", "iris c'est quoi", "junior entreprise", "présentation","who are you"],
       "responses": [
-        "IRIS Junior Création est une Junior-Entreprise étudiante spécialisée dans le développement web, mobile et le marketing digital, portée par le slogan #ToTheNEXTLevel."
+        "IRIS Junior Création est une Junior-Création étudiante spécialisée dans le développement web, mobile,chatbot et le marketing digital, portée par le slogan #ToTheNEXTLevel."
       ]
     },
     {
