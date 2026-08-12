@@ -2,7 +2,7 @@
   "intents": [
     {
       "name": "greeting",
-      "patterns": ["bonjour", "salut", "hello", "coucou", "bonsoir" ,"hi","bon aprés-midi"],
+      "patterns": ["bonjour", "salut", "hello", "coucou", "bonsoir" ,"hi","bon aprés-midi", "hey there", "good morning", "good evening", "bon matin", "bonne journée", "hi there", "good afternoon", "hey"],
       "responses": [
         "Bonjour ! Je suis l'assistant virtuel d'IRIS Junior Création. Comment puis-je vous aider ?"
       ]
